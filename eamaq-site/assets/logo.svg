@@ -1,0 +1,8 @@
+<svg viewBox="0 0 240 70" xmlns="http://www.w3.org/2000/svg" aria-label="EAMAQ">
+  <circle cx="30" cy="35" r="26" fill="#d4af37"/>
+  <rect x="22" y="23" width="16" height="24" rx="3" fill="#000" opacity="0.95"/>
+  <g font-family="Arial, sans-serif" font-weight="800" font-size="28">
+    <text x="70" y="45" fill="#000">EA</text>
+    <text x="115" y="45" fill="#000">MAQ</text>
+  </g>
+</svg>
